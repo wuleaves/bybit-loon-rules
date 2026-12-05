@@ -68,6 +68,7 @@ DOMAIN-SUFFIX,bntrace.com
 DOMAIN-SUFFIX,bsappapi.cc
 DOMAIN-SUFFIX,bsappapi.com
 DOMAIN-SUFFIX,bscdnweb.com
+DOMAIN-SUFFIX,bybit.org
 DOMAIN-SUFFIX,cex.io
 DOMAIN-SUFFIX,chainid.network
 DOMAIN-SUFFIX,clearpool.finance
@@ -102,6 +103,8 @@ DOMAIN-SUFFIX,ethereum.org
 DOMAIN-SUFFIX,etherscan.io
 DOMAIN-SUFFIX,fantom.foundation
 DOMAIN-SUFFIX,fantom.network
+DOMAIN-SUFFIX,ffbbbdc6d3c353211fe2ba39c9f744cd.com
+DOMAIN-SUFFIX,ffe390afd658c19dcbf707e0597b846d.de
 DOMAIN-SUFFIX,fiat24.com
 DOMAIN-SUFFIX,flare.network
 DOMAIN-SUFFIX,fundingrates.xyz
@@ -204,6 +207,7 @@ DOMAIN-SUFFIX,wintermute.com
 DOMAIN-SUFFIX,wisecoin.com
 DOMAIN-SUFFIX,wiseid.com
 DOMAIN-SUFFIX,wisekey.com
+DOMAIN-SUFFIX,wsot2022.com
 DOMAIN-SUFFIX,wynd.network
 DOMAIN-SUFFIX,wyndlabs.ai
 DOMAIN-SUFFIX,xlayer.tech
