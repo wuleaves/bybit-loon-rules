@@ -59,20 +59,20 @@
     "steamcn": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/steam@cn.list"
   },
   "source_sha256": {
-    "Scholar": "cc5dd69efa2ca3e7273d39f719d69bead689751203ac949d3ed0f37fa4736387",
+    "Scholar": "a2ad771e5b2bd05b089a7357838b8bb75f78d471f316199a79c31869c306e107",
     "MyTVSuper": "93dbaf18957e3e5e6907acdff2f9f82bc776fbe1781995d6614f7f65e1b62c5d",
-    "Crypto": "fc9a54f6faaa6af1a4702eb0557cb06e5c2b0fa0259ba742c973084259b4aa43",
-    "AI": "1b7f556dcdc58a5b8f263698a8a607b45740f316b08338463c225913a13b5ce2",
+    "Crypto": "0829aea2dbb56f2791934bcaa9d999dd28010a867c7e0d1f9e093483833c12ff",
+    "AI": "fccaf4b78f9fcd6f15e7150c81a5b5ca87214169f0131ab15b3abb0f6a3e7eec",
     "YouTube": "e95f241fa4357918fc1066390c352aad750b571ddea15e3421d30c84e947ac10",
     "Google": "23f36d9e6d24b9251abe7283cddf322a9d993b443aed2894737a5df3e4385f66",
     "Netflix": "aa3e83152b51840332440177399fcae048733419f4dde7a65383757beedf369a",
     "Telegram": "2448b2699519cd258b10232fcacd01e89b7db04c8ce7fc860a4962518370a329",
     "Steam": "39d0906eee2be501771d2399a7890e2f22495d935f8e608bb1c3e3f2dc093c15",
     "Epic": "a582f3383d7f0bcfe9764b6ae54a43f2efc80abafc5d1b0a7c41cdb12ff5344d",
-    "Xbox": "8720dd0c0e20f9627ca33ba0da5242714df232ba4fa5846bbdac062dbcc93bfc",
+    "Xbox": "4c5206ae01cbe80f568aef1e9687d31a2f9d23be756f161c934c9eca51276a7b",
     "PlayStation": "d88cd99d5933c8e443a2f62d8defa88adbdeffe1ddc68abb432e914eaa9ea4cf",
     "HBO": "1aabe139b16a11aa7cbc88391cd17860e3fcd542a3f41bb988486eb31c2b4ada",
-    "DisneyPlus": "5a4f644b98a36cbcbf8082029bb9c176e5b38ceeb19d39501ace132cea0c43bd",
+    "DisneyPlus": "c04c94c5bf3302d9930ee5d8c3a6ae1597e3a6ffcc8e650a6b22fb22175275f0",
     "Bahamut": "04adcb8fb6a0959770219241cd7f471ed9037bb9c8a1156828375d2bb1b46321",
     "Bilibili": "d1d76d33c08b2bfaea6b1f661c87eeb2064f6ebd7c5dbe8e1f2bb8ab5b4acc98",
     "Microsoft": "413be8ee1a0672c91770d32ffc7d600aed91aed7f1e00eed3fb87c3bd5e3012f",
@@ -85,9 +85,9 @@
     "netflixip": "21b6ddeeac461f72bd0097e203d82916b38da6b53dce0cc768d7e4386a8baad0",
     "private": "49972ad557345dd1abe94a62892f06cbc5b4cef12bf8d7ac5beca454b5de9088",
     "privateip": "a5e833af11e66049c1b1e06dbb47aa3e02df2cea7fcdebf46b59fefb6087525a",
-    "proxy": "efaf1cf0e469510f6c19a4c890e175137e88af8a27bad9175b3466ccc4f2d9fe",
+    "proxy": "0a9053864bd2ee2a58b66af4d7aacb4ff784e5c452d40979792e2c845cc3e58c",
     "applecn": "2a6e5b0f49bd6852ae302959b96133f51833cde4bf61cc2ad12053a09087c859",
-    "mscn": "800c299724c57d244cf6148e31b85037e742d65a4dd4a4377594b55d777461e3",
+    "mscn": "f787c4d6fb52dd2f4344e7b296e381ce50dbc8669018ea80659bb5ce18846ef1",
     "steamcn": "e6b5348e481a87eba0a3a9e4131f3247d92a365cb980d45863399b216c3fde58"
   },
   "categories": {
@@ -276,11 +276,11 @@
       "earlier_shadowed": 5
     },
     "Overseas": {
-      "source_count": 27305,
+      "source_count": 27312,
       "independent_count": 22758,
       "effective_count": 22758,
-      "within_removed": 673,
-      "generic_excluded": 3874,
+      "within_removed": 679,
+      "generic_excluded": 3875,
       "earlier_shadowed": 0
     },
     "China": {
