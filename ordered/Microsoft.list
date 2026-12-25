@@ -7,11 +7,10 @@ DOMAIN-SUFFIX,bing
 DOMAIN-SUFFIX,hotmail
 DOMAIN-SUFFIX,microsoft
 DOMAIN-SUFFIX,office
-DOMAIN-SUFFIX,onedrive
-DOMAIN-SUFFIX,onedriveupdater
 DOMAIN-SUFFIX,skype
 DOMAIN-SUFFIX,windows
 DOMAIN-SUFFIX,1drv.com
+DOMAIN-SUFFIX,1drv.ms
 DOMAIN-SUFFIX,a-msedge.net
 DOMAIN-SUFFIX,aadrm.com
 DOMAIN-SUFFIX,adaptivecards.io
@@ -317,7 +316,11 @@ DOMAIN-SUFFIX,office.net
 DOMAIN-SUFFIX,office365.com
 DOMAIN-SUFFIX,office365love.com
 DOMAIN-SUFFIX,office365tw.com
+DOMAIN-SUFFIX,onedrive.co
 DOMAIN-SUFFIX,onedrive.com
+DOMAIN-SUFFIX,onedrive.eu
+DOMAIN-SUFFIX,onedrive.net
+DOMAIN-SUFFIX,onedrive.org
 DOMAIN-SUFFIX,onenote.com
 DOMAIN-SUFFIX,onenote.net
 DOMAIN-SUFFIX,onestore.ms
@@ -416,9 +419,9 @@ DOMAIN-SUFFIX,xamarin.com
 DOMAIN-SUFFIX,yammer.com
 DOMAIN-SUFFIX,live.com.au
 DOMAIN-SUFFIX,microsoftstore.com.hk
+DOMAIN-SUFFIX,onedrive.co.uk
 DOMAIN-SUFFIX,skype-edf.akadns.net
 DOMAIN-SUFFIX,skypedata.akadns.net
-DOMAIN-SUFFIX,spoprod-a.akamaihd.net
 DOMAIN-SUFFIX,visualstudio.co.uk
 DOMAIN,aurora-customization-usw2.lithium.com
 DOMAIN,img-prod-cms-rt-microsoft-com.akamaized.net
